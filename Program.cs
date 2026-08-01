@@ -44,8 +44,6 @@
             gemmember.membershipType = (MembershipType)typeChoice;
             gemmember.MembershipPrice = gemmember.Showprice(gemmember.membershipType);
 
-            // ✅ Output
-            Console.WriteLine("\n--- Member Info ---");
             Console.WriteLine($"ID: {gemmember.id}");
             Console.WriteLine($"Name: {gemmember.name}");
             Console.WriteLine($"Age: {gemmember.age}");
